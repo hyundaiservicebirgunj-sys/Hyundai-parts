@@ -1,0 +1,22 @@
+asgiref==3.11.1
+blinker==1.9.0
+click==8.3.1
+Django==6.0.2
+djangorestframework==3.16.1
+et_xmlfile==2.0.0
+Flask==3.1.2
+Flask-Login==0.6.3
+gunicorn==25.0.3
+itsdangerous==2.2.0
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+numpy @ file:///home/runner/.termux-build/python-numpy/src/dist/numpy-2.2.5-cp312-cp312-linux_aarch64.whl#sha256=b28ce81b8c071c0f1f798027067c41c371aba2bf5b29a6649f10dd35a09ce4b1
+openpyxl==3.1.5
+packaging==26.0
+pandas @ file:///home/builder/.termux-build/python-pandas/src/dist/pandas-3.0.1-cp312-cp312-linux_aarch64.whl#sha256=fa97fc1f2fe1efd9f33bdd8a33e4f0dc9bece7e092873dd1782c57c610957ae3
+python-dateutil==2.9.0.post0
+six==1.17.0
+sqlparse==0.5.5
+tzdata==2025.3
+Werkzeug==3.1.5
+whitenoise==6.11.0
